@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#263128"/><stop offset="1" stop-color="#101511"/></linearGradient><pattern id="p" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#c6f36b" stroke-opacity=".12"/></pattern></defs>
-<rect width="600" height="800" fill="url(#g)"/><rect width="600" height="800" fill="url(#p)"/>
-<circle cx="300" cy="285" r="100" fill="#c6f36b" fill-opacity=".13" stroke="#c6f36b" stroke-opacity=".5" stroke-width="2"/>
-<path d="M120 690c18-145 82-220 180-220s162 75 180 220" fill="#c6f36b" fill-opacity=".13" stroke="#c6f36b" stroke-opacity=".5" stroke-width="2"/>
-<text x="300" y="300" fill="#c6f36b" font-family="Arial,sans-serif" font-size="100" text-anchor="middle" dominant-baseline="middle">R</text>
-<text x="300" y="755" fill="#dce8d7" font-family="monospace" font-size="20" text-anchor="middle" letter-spacing="5">ADD YOUR PHOTO</text></svg>
