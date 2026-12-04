@@ -3,98 +3,95 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090b0a">
-  <meta name="description" content="Rakesh — personal portfolio, projects, skills and contact information.">
-  <meta property="og:title" content="Rakesh — Personal Portfolio">
-  <meta property="og:description" content="A little about me, what I do, and what I'm building.">
+  <meta name="theme-color" content="#080a09">
+  <meta name="description" content="Rakesh — technology enthusiast, curious learner and digital creator. Explore my profile, interests and projects.">
+  <meta property="og:title" content="Rakesh | Personal Portfolio">
+  <meta property="og:description" content="Technology, ideas and things I'm building.">
   <meta property="og:type" content="website">
-  <title>rakeshtech | Official Website</title>
+  <title>Rakesh | Personal Portfolio</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Rakesh home"><span class="brand-mark">R</span><span>rakesh<span class="brand-dot">.</span>party</span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#contact" class="nav-contact">Let's talk <span>↗</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">What I do</a><a href="#work">Projects</a><a href="#contact" class="nav-contact">Let's talk <span>↗</span></a>
     </nav>
   </header>
 
   <main>
     <section class="hero section-wrap" id="home">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR CONNECTIONS <span class="eyebrow-line"></span></div>
-        <h1>Ideas into<br><span class="outline-text">digital</span> reality<span class="lime">.</span></h1>
-        <p class="hero-lead">Hi, I'm <strong>Rakesh</strong> — curious by nature, driven by technology, and always building what's next.</p>
+        <div class="eyebrow"><span class="status-dot"></span> CURIOUS BY NATURE <span class="eyebrow-line"></span></div>
+        <p class="hero-overline">HELLO, I'M RAKESH</p>
+        <h1>Curious mind.<br><span class="outline-text">Digital</span> world<span class="lime">.</span></h1>
+        <p class="hero-lead">I explore technology, learn by doing and enjoy turning ideas into useful digital experiences.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#work">Explore my work <span>↘</span></a>
           <a class="text-link" href="#contact">Get in touch <span>↗</span></a>
         </div>
-        <div class="hero-meta"><span>BASED IN SAUDI ARABIA</span><span class="meta-separator"></span><span>OPEN TO OPPORTUNITIES</span></div>
+        <div class="hero-meta"><span>BASED IN SAUDI ARABIA</span><span class="meta-separator"></span><span>ALWAYS LEARNING</span></div>
       </div>
-      <div class="hero-visual">
-        <div class="visual-grid"></div>
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="profile-frame">
-          <img
-  src="./profile.jpg"
-  alt="Rakesh Profile Photo"
-  class="profile-photo"
-  loading="eager"
->
-        </div>
-        <div class="floating-card card-top"><span class="tiny-label">CURRENT FOCUS</span><strong>Learning · Creating · Growing</strong></div>
-        <div class="floating-card card-bottom"><span class="card-symbol">✳</span><div><span class="tiny-label">PERSONAL SPACE</span><strong>Built with purpose.</strong></div></div>
+      <div class="hero-visual" aria-label="Rakesh profile">
+        <div class="visual-grid"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="profile-frame"><img src="./profile.jpg" alt="Portrait of Rakesh" class="profile-photo" fetchpriority="high"></div>
+        <div class="floating-card card-top"><span class="tiny-label">CURRENT MODE</span><strong>Learning · Creating · Growing</strong></div>
+        <div class="floating-card card-bottom"><span class="card-symbol">✳</span><div><span class="tiny-label">PERSONAL PHILOSOPHY</span><strong>Stay curious.</strong></div></div>
         <div class="visual-index">01 <span>/</span> 04</div>
       </div>
       <a class="scroll-cue" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
     </section>
 
-    <section class="intro section-wrap" id="about">
-      <div class="section-kicker">01 / A LITTLE ABOUT ME</div>
+    <section class="intro section-wrap section" id="about">
+      <div class="section-kicker">01 / ABOUT</div>
       <div class="intro-content">
-        <h2>Not just a name.<br>A <span class="lime">work in progress.</span></h2>
-        <div class="intro-text"><p>I'm Rakesh. I enjoy exploring technology, learning new skills and turning ideas into useful digital experiences. This is my corner of the internet — a place to share what I'm learning, creating and working towards.</p><p class="muted">I'm always open to meaningful conversations, collaborations and new opportunities.</p><a class="underlined-link" href="#contact">A little more? Let's connect <span>↗</span></a></div>
+        <h2>Always learning.<br><span class="lime">Always evolving.</span></h2>
+        <div class="intro-text">
+          <p>I'm Rakesh. I enjoy exploring technology, discovering useful tools and learning how things work. This website is my digital space to share a little about me, the things that interest me and the projects I build along the way.</p>
+          <p class="muted">I believe progress comes from curiosity, consistency and being willing to start.</p>
+          <a class="underlined-link" href="#contact">Let's start a conversation <span>↗</span></a>
+        </div>
       </div>
     </section>
 
-    <section class="skills section-wrap" id="skills">
-      <div class="section-heading"><div><div class="section-kicker">02 / WHAT I BRING</div><h2>Curiosity is my<br><span class="outline-text">superpower.</span></h2></div><p class="section-note">A growing toolkit shaped by curiosity, practice and a willingness to try something new.</p></div>
+    <section class="skills section-wrap section" id="skills">
+      <div class="section-heading"><div><div class="section-kicker">02 / MY APPROACH</div><h2>Built on<br><span class="outline-text">curiosity.</span></h2></div><p class="section-note">A practical mindset, an open mind and a growing interest in the possibilities of technology.</p></div>
       <div class="skill-grid">
-        <article class="skill-card"><span class="skill-number">01</span><span class="skill-icon">⌘</span><h3>Technology</h3><p>Exploring digital tools, platforms and practical ways to make technology work better.</p><span class="skill-tag">ALWAYS LEARNING</span></article>
-        <article class="skill-card"><span class="skill-number">02</span><span class="skill-icon">✳</span><h3>Creative thinking</h3><p>Finding fresh perspectives, shaping ideas and paying attention to the details.</p><span class="skill-tag">IDEA TO ACTION</span></article>
-        <article class="skill-card"><span class="skill-number">03</span><span class="skill-icon">↗</span><h3>Problem solving</h3><p>Breaking challenges into manageable steps and staying focused on useful outcomes.</p><span class="skill-tag">MAKE IT HAPPEN</span></article>
+        <article class="skill-card reveal"><span class="skill-number">01</span><span class="skill-icon">⌘</span><h3>Technology</h3><p>Exploring digital tools, platforms and practical ways to make technology work better.</p><span class="skill-tag">EXPLORE & LEARN</span></article>
+        <article class="skill-card reveal"><span class="skill-number">02</span><span class="skill-icon">✳</span><h3>Creative thinking</h3><p>Finding fresh perspectives, shaping ideas and paying attention to the details.</p><span class="skill-tag">IDEA TO ACTION</span></article>
+        <article class="skill-card reveal"><span class="skill-number">03</span><span class="skill-icon">↗</span><h3>Problem solving</h3><p>Breaking challenges into manageable steps and staying focused on useful outcomes.</p><span class="skill-tag">KEEP IMPROVING</span></article>
       </div>
     </section>
 
-    <section class="work section-wrap" id="work">
+    <section class="work section-wrap section" id="work">
       <div class="section-kicker">03 / SELECTED WORK</div>
-      <div class="work-heading"><h2>Things I'm<br><span class="lime">building.</span></h2><p>This space is ready for your projects. Replace these starter cards with real work, links and outcomes as you add them.</p></div>
+      <div class="work-heading"><h2>Ideas in<br><span class="lime">progress.</span></h2><p>A few things I'm exploring. I'll add more projects and details here as I build and learn.</p></div>
       <div class="project-list">
-        <article class="project-row"><div class="project-index">01</div><div class="project-info"><span class="project-type">PERSONAL BRAND · WEB</span><h3>My digital home</h3><p>A personal portfolio to bring my profile, interests and work together in one place.</p></div><div class="project-status">LIVE ON THE WEB <span>↗</span></div></article>
-        <article class="project-row"><div class="project-index">02</div><div class="project-info"><span class="project-type">EXPERIMENT · IN PROGRESS</span><h3>Next idea goes here</h3><p>Add a short description of a project you're proud of and what you learned from it.</p></div><div class="project-status">COMING SOON <span>＋</span></div></article>
-        <article class="project-row"><div class="project-index">03</div><div class="project-info"><span class="project-type">FUTURE PROJECT</span><h3>Something useful</h3><p>Showcase a website, creative experiment, achievement or side project here.</p></div><div class="project-status">IN THE WORKS <span>＋</span></div></article>
+        <article class="project-row reveal"><div class="project-index">01</div><div class="project-info"><span class="project-type">PERSONAL BRAND · WEB</span><h3>My digital home</h3><p>A personal portfolio bringing my profile, interests and work together in one place.</p></div><span class="project-status">LIVE PROJECT <span>↗</span></span></article>
+        <article class="project-row reveal"><div class="project-index">02</div><div class="project-info"><span class="project-type">DIGITAL EXPERIMENT</span><h3>Learning by building</h3><p>Exploring new tools and creating small experiments to turn ideas into practical skills.</p></div><span class="project-status">IN PROGRESS <span>＋</span></span></article>
+        <article class="project-row reveal"><div class="project-index">03</div><div class="project-info"><span class="project-type">MORE TO COME</span><h3>The next chapter</h3><p>This space will grow with new projects, useful discoveries and things worth sharing.</p></div><span class="project-status">COMING SOON <span>＋</span></span></article>
       </div>
     </section>
 
-    <section class="contact section-wrap" id="contact">
+    <section class="contact section-wrap section" id="contact">
       <div class="contact-panel">
-        <div class="section-kicker">04 / YOUR TURN</div>
-        <h2>Have an idea?<br><span class="lime">Let's talk.</span></h2>
-        <p>Good things start with a conversation. Reach out — I'd be happy to hear from you.</p>
-        <a class="button button-primary" href="https://wa.me/966554530205" target="_blank" rel="noopener">Message me on WhatsApp <span>↗</span></a>
+        <div class="section-kicker">04 / GET IN TOUCH</div>
+        <h2>Have something<br><span class="lime">in mind?</span></h2>
+        <p>I'm always happy to connect, exchange ideas and hear about interesting opportunities.</p>
+        <a class="button button-primary" href="https://wa.me/966554530205" target="_blank" rel="noopener noreferrer">Message me on WhatsApp <span>↗</span></a>
         <div class="contact-foot"><span>WHATSAPP</span><span>+966 55 453 0205</span></div>
       </div>
-      <div class="contact-side"><div class="big-asterisk">✳</div><span>LET'S MAKE<br>SOMETHING<br>MATTER.</span><div class="side-line"></div><span class="side-url">rakesh.party</span></div>
+      <div class="contact-side"><div class="big-asterisk">✳</div><span>STAY CURIOUS.<br>KEEP BUILDING.<br>MAKE IT MATTER.</span><div class="side-line"></div><span class="side-url">rakesh.party</span></div>
     </section>
   </main>
 
   <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">R</span><span>rakesh<span class="brand-dot">.</span>party</span></a><span>© <span id="year"></span> Rakesh. Made with intention.</span><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
-  <script src="script.js"></script>
 </body>
 </html>
