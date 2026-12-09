@@ -1,25 +1,21 @@
-# Rakesh — rakesh.party portfolio
+# Rakesh Kumar G — Portfolio
+Responsive static portfolio built with HTML, CSS and vanilla JavaScript.
 
-A responsive, static portfolio website designed for Cloudflare Pages.
+## Main files
+- `index.html` — content and metadata
+- `style.css` — responsive dark theme with lime accents
+- `script.js` — mobile navigation, current year and reveal effects
+- `profile.webp` — latest profile photograph supplied for this redesign
+- `chatbot-widget.js` and `functions/api/chat.js` — existing chatbot files retained
+- `favicon.svg` — site icon
 
-## 1. Profile photo
-Your profile photo is already included at `assets/profile.jpg`. Replace that file if you want to use a different portrait.
+## Safe deployment
+1. Keep production `main` unchanged while reviewing.
+2. Upload these files to the `website-redesign` development branch in the existing GitHub repository.
+3. Keep the existing `functions/` folder and chatbot files.
+4. Test the Cloudflare preview on desktop and mobile.
+5. Deploy to `main` only after approving the preview.
 
-## 2. Personalise the content
-Edit `index.html` to update the About section, skills and project cards. The current copy is starter text and should be adjusted to reflect your real experience and projects.
+No build command is needed for the static front end. Keep any existing Cloudflare secrets required by the chatbot; never put API keys in browser-side files.
 
-## 3. Publish with GitHub + Cloudflare Pages
-1. Create a GitHub repository, for example `rakesh-portfolio`.
-2. Upload all files and folders from this project to the repository root.
-3. In Cloudflare Dashboard, open **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
-4. Select your GitHub repository.
-5. Framework preset: **None**. Build command: leave blank. Build output directory: `/` (or `.` if the dashboard requires it).
-6. Deploy. Cloudflare will provide a `*.pages.dev` preview URL.
-7. In the Pages project, open **Custom domains** → **Set up a custom domain** → enter `rakesh.party`.
-8. Follow Cloudflare's DNS prompts. Keep the domain's nameservers on Cloudflare.
-
-## WhatsApp
-The contact button currently opens `https://wa.me/966554530205`.
-
-## Cost
-This is a static site and can be hosted on Cloudflare Pages' free plan, subject to Cloudflare's current plan limits and terms. A domain registration/renewal fee may still apply.
+BE 10X role and January 2025 start date are based on details confirmed by Rakesh. Previous roles and education are transcribed from the supplied CV. AI-powered website and automation projects are marked in development.
